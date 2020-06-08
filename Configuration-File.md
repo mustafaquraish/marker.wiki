@@ -53,5 +53,5 @@ tests:
       exit_code: 0                  # Expected exit code for success
       timeout: 1                    # Max. seconds to run test case
       output: true                  # Output test logs to report
-    - criteria: *default_criteria   # (MarkUs only) Test criteria
+      criteria: *default_criteria   # (MarkUs only) Test criteria
 ```
