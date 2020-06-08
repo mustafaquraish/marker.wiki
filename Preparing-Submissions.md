@@ -32,8 +32,7 @@ All the code in the students directory is then compiled, and an empty marksheet 
 
 - The following defines the command for compilation, and the file to store the compilation logs in:
     ```yaml
-    compile: <compile command>
-
+    compile: <command>
     compile_log: <filename>
     ```
 
