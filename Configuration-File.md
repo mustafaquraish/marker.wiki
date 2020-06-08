@@ -46,12 +46,12 @@ include_compile_log: true       # Include compile logs in report
 
 tests:
     - description: ""               # Description for test
-    - mark: 1                       # Marks for test case
-    - before: null                  # Setup command before test
-    - command: {no default}         # Command to run test case
-    - after: null                   # Cleanup command after test
-    - exit_code: 0                  # Expected exit code for success
-    - timeout: 1                    # Max. seconds to run test case
-    - output: true                  # Output test logs to report
+      mark: 1                       # Marks for test case
+      before: null                  # Setup command before test
+      command: {no default}         # Command to run test case
+      after: null                   # Cleanup command after test
+      exit_code: 0                  # Expected exit code for success
+      timeout: 1                    # Max. seconds to run test case
+      output: true                  # Output test logs to report
     - criteria: *default_criteria   # (MarkUs only) Test criteria
 ```
