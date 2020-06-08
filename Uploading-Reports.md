@@ -23,9 +23,9 @@ assgn_dir/candidates/<student_id>/<testing_dir>/<report>
 - The testing directory used is specified in the configuration with:
     ```yaml
     # Relative to assgn_dir/candidates/<student_id>/
-    testing_dir: <directory>        # (DEFAULT: ".", current)
+    testing_dir: <directory>
     ```
 - The expected report file name defined by:
     ```yaml
-    report: <filename>              # (DEFAULT: report.txt)   
+    report: <filename>
     ```
