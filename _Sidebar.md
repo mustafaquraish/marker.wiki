@@ -4,7 +4,7 @@
 
 - [Access Tokens](https://github.com/mustafaquraish/marker/wiki/Access-Tokens)
 
-- [Configuration](https://github.com/mustafaquraish/marker/wiki/Configuration)
+- [Configuration File](https://github.com/mustafaquraish/marker/wiki/Configuration-File)
 
 ### Common Utilities
 
