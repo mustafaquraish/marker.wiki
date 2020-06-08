@@ -10,16 +10,20 @@ Arguments:
 
 ---
 
-Runs all the specified test cases for the submissions, generates the report files and outputs the list of marks into the marksheet. The report files are stored inside the testing directory provided.
+Runs all the specified test cases for the submissions, generates the report files and outputs the list of marks (per test) for each submission into the marksheet. The report files are stored inside the testing directory provided.
 
-**Note:** By default, the marker only runs on the unmarked submissions in the 
+**Note 1:** By default, the marker only runs on the unmarked submissions in the 
 marksheet. This is convenient to be able to remark a student/group (and *only* them) by just manually clearing their mark. This can be overridden with the `--all` or `-a` flag.
 
-**Note:** Because of running several processes in parallel, sometimes the CPU gets loaded causes tests to timeout when they really shouldn't. Running a quick grep with 
+**Note 2:** Because of running several processes in parallel, sometimes the CPU gets loaded causes tests to timeout when they really shouldn't. Running a quick grep with 
 ```sh
 grep "Timed out" assgn_dir/candidates/*/testing_dir/report_file
 ```
 should tell you roughly how many of them are being timed out. If this numbers seems too high, try running the marker with the `--no-parallel` flag.
+
+**Note 3.1:** (MarkUs) The criteria are not used during marking. The marks for all the test cases are simply stored in a list. When uploading the marks, they are accumulated into the respective criteria. 
+
+**Note 3.2:** (Canvas) Mark breakdowns are not supported in the gradesheet. The list of marks for each submission is summed for a total mark which is then uploaded. The report files will contain the breakdown.
 
 ---
 
