@@ -11,7 +11,7 @@ The information from the configuration file is used to download the student subm
 
 Assuming `assgn_dir` is initially empty, the following directory structure will be created after the command finishes:
 
-```
+```yaml
 assgn_dir/
 ├── candidates/
 │   ├── student_1_id/
@@ -30,13 +30,13 @@ assgn_dir/
 ### Canvas
 
 - Canvas only allows one file to be submitted for each assignment. The following line in the configuration controls what the file should be renamed to:
-    ```
+    ```yaml
     file_name: <filename>
     ```
 
 - The following line enables / disables downloading of late submissions:
-    ```
-    allow_late: <true/false>       (DEFAULT: false)
+    ```yaml
+    allow_late: <true/false>
     ```
 
 ### MarkUs
