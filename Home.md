@@ -47,4 +47,4 @@ The marker has the ability to download the student code, copy over the extra-fil
 
 ---
 
-For details on each of the specific sub-commands, please look at the corresponding pages on the right
+For details on each of the specific sub-commands and options for configuration, please look at the corresponding pages in the section on the right.
