@@ -42,7 +42,7 @@ assgn_dir/
 ### MarkUs
 
 - You can only download collected submissions. By default, all the submitted files will be downloaded in a zip file. If you want to download them individually (unarchived), specify each of the wanted files as follows:
-    ```
+    ```yaml
     file_names:
         - <file 1>
         - <file 2>
