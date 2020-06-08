@@ -2,6 +2,8 @@
 
 - [Overview and installation](https://github.com/mustafaquraish/marker/wiki)
 
+- [Access Tokens](https://github.com/mustafaquraish/marker/wiki/Access-Tokens)
+
 - [Configuration](https://github.com/mustafaquraish/marker/wiki/Configuration)
 
 ### Common Utilities
