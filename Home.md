@@ -4,9 +4,9 @@ Welcome to the marker wiki!
 
 There are 2 ways to install the `marker` command on your system that encapsulates all the functionality:
 
-### Through a package manager (Coming soon...)
+### Through a package manager
 
-Install through `pip` using:
+Due to a name conflict with `marker`, this package is registered on pypi as `automark`. Install through `pip` using:
 ```
 pip install automark
 ```
