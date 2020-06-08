@@ -62,6 +62,10 @@ should tell you roughly how many of them are being timed out. If this numbers se
     ```yaml
     include_compile_log: <true/false>   # (DEFAULT: true)
     ```
+- Default criteria for the test cases if not individually specified. (MarkUs only; ignored for Canvas).
+    ```yaml
+    default_criteria: <criteria>        # (DEFAULT: tests)
+    ```
 
 ---
 
@@ -115,4 +119,8 @@ For each test case, the following fields are available for configuration:
 - Whether to output the logs for this test case to the report:
     ```yaml
     output: <true/false>        # (DEFAULT: true)
+    ```
+- Criteria to count the test marks for. (MarkUs only; ignored for Canvas).
+    ```yaml
+    criteria: <criteria>       # (DEFAULT: `default_criteria`)
     ```
