@@ -18,7 +18,7 @@ All the code in the students directory is then compiled, and an empty marksheet 
 
 - The following specifies which files/directories to import from `src_dir` into `assgn_dirs/candidates/<student_id>/`:
     ```yaml
-    import:                         # (DEFAULT : No files imported)
+    import:
         - <file 1>
         - <file 2>
         - <directory 1>
@@ -27,19 +27,19 @@ All the code in the students directory is then compiled, and an empty marksheet 
 - The following defines the folder where all the compilation and testing should take place (for instance if you want to run the tests inside `<directory 1>`):
     ```yaml
     # RELATIVE to assgn_dir/candidates/<student_id>/
-    testing_dir: <directory 1>      # (DEFAULT: ".", current)
+    testing_dir: <directory 1>
     ```
 
 - The following defines the command for compilation, and the file to store the compilation logs in:
     ```yaml
-    compile: <compile command>      # (DEFAULT: "echo Compiling...")
+    compile: <compile command>
 
-    compile_log: <filename>         # (DEFAULT: compile.log)
+    compile_log: <filename>
     ```
 
 - The following specifies the name of the marksheet to be created:
     ```yaml
-    marksheet: <filename>           # (DEFAULT: marksheet.yml)
+    marksheet: <filename>
     ```
 
 <!-- 
