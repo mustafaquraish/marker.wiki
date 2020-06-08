@@ -11,7 +11,7 @@ Reads the marks for each (marked) submission from the marksheet and uploads them
 
 **MarkUs:** The per-test marks list is loaded from the marksheet, and the configuration is used to accumulate them into per-criteria marks, which are then uploaded.
 
-**Canvas:** Mark breakdowns are not supported in the gradesheet. The list of marks for each submission is summed for a total mark which is then uploaded. The report files will contain the breakdown.
+**Canvas:** Mark breakdowns are not supported in the Canvas gradesheet. The list of marks for each submission is summed for a total mark which is then uploaded. The report files will contain the breakdown.
 
 ---
 
@@ -19,7 +19,7 @@ Reads the marks for each (marked) submission from the marksheet and uploads them
 
 - The marksheet used is specified in the configuration with:
     ```yaml
-    marksheet: <filename>               # (DEFAULT: marksheet.yml)
+    marksheet: <filename>
     ```
 
 ### MarkUs specific
@@ -28,14 +28,14 @@ The following options are to assist breaking down the marks per-criteria for Mar
 
 - Default criteria for the test cases if not individually specified.
     ```yaml
-    default_criteria: <criteria>        # (DEFAULT: tests)
+    default_criteria: <criteria>
     ```
 
 - *For each test case*, which criteria to count the test marks towards.
     ```yaml
     tests:
         - (options for test 1)
-          criteria: <criteria>          # (DEFAULT: `default_criteria`)
+          criteria: <criteria>
           (options for test 1)
 
         - ...          
