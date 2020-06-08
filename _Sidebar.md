@@ -1,0 +1,17 @@
+### General
+
+- [Overview and installation](https://github.com/mustafaquraish/marker/wiki)
+
+- [Configuration](https://github.com/mustafaquraish/marker/wiki/Configuration)
+
+### Common Utilities
+
+- [Downloading Submissions](https://github.com/mustafaquraish/marker/wiki/Downloading-Submissions)
+
+- [Preparing Submissions](https://github.com/mustafaquraish/marker/wiki/Preparing-Submissions)
+
+- [Marking Submissions](https://github.com/mustafaquraish/marker/wiki/Marking-Submissions)
+
+- [Uploading Reports](https://github.com/mustafaquraish/marker/wiki/Uploading-Reports)
+
+- [Uploading Marks](https://github.com/mustafaquraish/marker/wiki/Uploading-Marks)
