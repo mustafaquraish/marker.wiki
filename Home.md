@@ -4,7 +4,7 @@ Welcome to the marker wiki!
 
 There are 2 ways to install the `marker` command on your system that encapsulates all the functionality:
 
-### Through a package manager
+### Through a package manager (Coming soon...)
 
 Install through `pip` using:
 ```
