@@ -28,7 +28,7 @@ Alternatively, the provided `Makefile` can perform the build and (re)installatio
 
 All the utilities use (and assume) the following directory structure:
 
-```
+```yaml
 assgn_dir/
 ├── marksheet.yml
 ├── candidates/
