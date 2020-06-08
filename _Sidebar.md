@@ -17,3 +17,7 @@
 - [Uploading Reports](https://github.com/mustafaquraish/marker/wiki/Uploading-Reports)
 
 - [Uploading Marks](https://github.com/mustafaquraish/marker/wiki/Uploading-Marks)
+
+### MarkUs Utilities
+
+- [Setting Marking Status](https://github.com/mustafaquraish/marker/wiki/Setting-Marking-Status)
