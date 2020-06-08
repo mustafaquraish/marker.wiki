@@ -21,10 +21,6 @@ grep "Timed out" assgn_dir/candidates/*/testing_dir/report_file
 ```
 should tell you roughly how many of them are being timed out. If this numbers seems too high, try running the marker with the `--no-parallel` flag.
 
-**Note 3.1:** (MarkUs) The criteria are not used during marking. The marks for all the test cases are simply stored in a list. When uploading the marks, they are accumulated into the respective criteria. 
-
-**Note 3.2:** (Canvas) Mark breakdowns are not supported in the gradesheet. The list of marks for each submission is summed for a total mark which is then uploaded. The report files will contain the breakdown.
-
 ---
 
 ## Configuration options
@@ -65,10 +61,6 @@ should tell you roughly how many of them are being timed out. If this numbers se
 - The following specifies whether to add the compilation logs in the report file:
     ```yaml
     include_compile_log: <true/false>   # (DEFAULT: true)
-    ```
-- Default criteria for the test cases if not individually specified. (MarkUs only; ignored for Canvas).
-    ```yaml
-    default_criteria: <criteria>        # (DEFAULT: tests)
     ```
 
 ---
@@ -124,7 +116,7 @@ For each test case, the following fields are available for configuration:
     ```yaml
     output: <true/false>        # (DEFAULT: true)
     ```
-- Criteria to count the test marks for. (MarkUs only; ignored for Canvas).
+- Criteria to count the test marks for. For more information, look at [MarkUs specific upload configurations](https://github.com/mustafaquraish/marker/wiki/Uploading-Marks#markus-specific).
     ```yaml
     criteria: <criteria>       # (DEFAULT: `default_criteria`)
     ```
