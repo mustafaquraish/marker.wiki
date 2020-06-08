@@ -16,5 +16,5 @@ Sets the marking status of all the students in the marksheet to the given value.
 
 - The marksheet used is specified in the configuration with:
     ```yaml
-    marksheet: <filename>               # (DEFAULT: marksheet.yml)
+    marksheet: <filename>
     ```
