@@ -28,39 +28,39 @@ should tell you roughly how many of them are being timed out. If this numbers se
 - The following defines the folder where all the compilation and testing should take place (for instance if you want to run the tests inside `<directory 1>`):
     ```yaml
     # Relative to assgn_dir/candidates/<student_id>/
-    testing_dir: <directory 1>      # (DEFAULT: ".", current)
+    testing_dir: <directory 1>
     ```
 
 - If the `--recompile` flag is used, the following defines the command for compilation, and the file to store the compilation logs in:
     ```yaml
-    compile: <compile command>      # (DEFAULT: "echo Compiling...")
-    compile_log: <filename>         # (DEFAULT: compile.log)
+    compile: <command>
+    compile_log: <filename>
     ```
 
 - The following defines a command that can be used to check for succesful compilation (ideally checking to see if the executable was formed). If provided, failing this check will not run the tests.
     ```yaml
     # If the commands exits with status 0, the check passed
-    compile_check: <command>        # (DEFAULT: null; no check)
+    compile_check: <command>
     ```
 
 - The following specifies the name of the marksheet to be used:
     ```yaml
-    marksheet: <filename>           # (DEFAULT: marksheet.yml)
+    marksheet: <filename>
     ```
 
 - The following specifies the name of the report file to be made:
     ```yaml
-    report: <filename>              # (DEFAULT: report.txt)
+    report: <filename>
     ```
 
 - The following specifies some text to be put at the top of report file o provide some information:
     ```yaml
-    report_header: <text>           # (DEFAULT: null; no header)
+    report_header: <text>
     ```
 
 - The following specifies whether to add the compilation logs in the report file:
     ```yaml
-    include_compile_log: <true/false>   # (DEFAULT: true)
+    include_compile_log: <true/false>
     ```
 
 ---
@@ -86,37 +86,37 @@ For each test case, the following fields are available for configuration:
 
 - Brief description of the test to add to the report:
     ```yaml
-    description: <text>         # (DEFAULT: " ")
+    description: <text>
     ```
 - The amount of marks allocated to the test case:
     ```yaml
-    mark: <number>              # (DEFAULT: 1)
+    mark: <number>
     ```
 - Command to run some setup before the test case:
     ```yaml
-    before: <command>           # (DEFAULT: null; do nothing)
+    before: <command>
     ```
 - Command to run the actual test case:
     ```yaml
-    command: <command>          # No default, must be given
+    command: <command>
     ```
 - Command to run some cleanup after the test case is done:
     ```yaml
-    after: <command>            # (DEFAULT: null; do nothing)
+    after: <command>
     ```
 - Time (in seconds) allotted to the test case before timing out:
     ```yaml
-    timeout: <number>           # (DEFAULT: 1)
+    timeout: <number>
     ```
-- Expected exit code of the test command on success:
+- Expected exit code of the test command on success (used to check if the test passed):
     ```yaml
-    exit_code: <int>            # (DEFAULT: 0)
+    exit_code: <int>
     ```
 - Whether to output the logs for this test case to the report:
     ```yaml
-    output: <true/false>        # (DEFAULT: true)
+    output: <true/false>
     ```
 - Criteria to count the test marks for. For more information, look at [MarkUs specific upload configurations](https://github.com/mustafaquraish/marker/wiki/Uploading-Marks#markus-specific).
     ```yaml
-    criteria: <criteria>       # (DEFAULT: `default_criteria`)
+    criteria: <criteria>
     ```
