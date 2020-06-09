@@ -39,7 +39,7 @@ marksheet: marksheet.yml        # Marksheet to be used
 testing_dir: .                  # Testing dir, relative to student dir.
 imports: []                     # List of files/dirs to be imported.
 
-compile: echo "Compiling..."    # Command to compile the code
+compile: null                   # Command to compile the code
 compile_log: compile.log        # File to output compilation logs
 compile_check: null             # Command to check successful compile
 include_compile_log: true       # Include compile logs in report
