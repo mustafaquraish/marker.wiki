@@ -30,7 +30,7 @@ All the code in the students directory is then compiled, and an empty marksheet 
     testing_dir: <directory 1>
     ```
 
-- The following defines the command for compilation, and the file to store the compilation logs in:
+- The following defines the command for compilation, and the file to store the compilation logs in. If the compile command is `null`, there are no compile logs made.
     ```yaml
     compile: <command>
     compile_log: <filename>
