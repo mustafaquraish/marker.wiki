@@ -31,7 +31,7 @@ should tell you roughly how many of them are being timed out. If this numbers se
     testing_dir: <directory 1>
     ```
 
-- If the `--recompile` flag is used, the following defines the command for compilation, and the file to store the compilation logs in:
+- If the `--recompile` flag is used, the following defines the command for compilation, and the file to store the compilation logs in. If the compile command is `null`, nothing is run and no logs are made.
     ```yaml
     compile: <command>
     compile_log: <filename>
@@ -58,7 +58,7 @@ should tell you roughly how many of them are being timed out. If this numbers se
     report_header: <text>
     ```
 
-- The following specifies whether to add the compilation logs in the report file:
+- The following specifies whether to add the compilation logs in the report file. If no compile option was given (and compile logs not made), then nothing is included regardless of this option.
     ```yaml
     include_compile_log: <true/false>
     ```
