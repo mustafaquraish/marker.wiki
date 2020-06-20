@@ -29,7 +29,7 @@ assgn_dir/
 
 ### Canvas
 
-- Canvas only allows one file to be submitted for each assignment. The following line in the configuration controls what the file should be renamed to:
+- Since Canvas does not give you a way to restrict the file names of the submissions, it is recommended to only get the students to submit one file per Canvas assignment. The following line in the configuration controls what the file should be renamed to:
     ```yaml
     file_name: <filename>
     ```
