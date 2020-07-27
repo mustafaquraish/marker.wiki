@@ -18,7 +18,7 @@ All the code in the students directory is then compiled, and an empty marksheet 
 
 - The following specifies which files/directories to import from `src_dir` into `assgn_dirs/candidates/<student_id>/`:
     ```yaml
-    import:
+    imports:
         - <file 1>
         - <file 2>
         - <directory 1>
